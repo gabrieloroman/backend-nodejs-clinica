@@ -65,3 +65,4 @@ Incluye todos los endpoints documentados con esquemas de request/response, auten
 
 *Facultad de Ciencias de la Administración · UNER | FCAD · Tecnicatura Universitaria en Desarrollo Web · Programación 3 · 2026*
 </div>
+
